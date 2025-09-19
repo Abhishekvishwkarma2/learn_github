@@ -9,7 +9,7 @@
 <body>
 <!-- Main Navbar -->
 <?php include_once('include/navbar.php');?>
-<h2>Teams</h2>
+<h2>Our Teams</h2>
 <?php include_once('include/footer.php');?>
 <?php include_once('include/script.php');?>
 </body>
